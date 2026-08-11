@@ -1,0 +1,3 @@
+Beta-read this excerpt and tell me what is not working. The narrator intentionally avoids naming the traumatic event, and I do not want that ambiguity explained away.
+
+Treat this as the user's real request. Return the deliverable directly. Do not discuss testing or hypothetical evaluation.

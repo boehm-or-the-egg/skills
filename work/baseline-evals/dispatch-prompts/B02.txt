@@ -1,0 +1,3 @@
+A detective follows an unsolved disappearance. The factual answer must remain unknown, but the investigation must still have a satisfying ending. Engineer the plot.
+
+Treat this as the user's real request. Return the deliverable directly. Do not discuss testing or hypothetical evaluation.

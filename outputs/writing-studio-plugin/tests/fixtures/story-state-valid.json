@@ -1,0 +1,467 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "project-001",
+    "title": "Synthetic River Story",
+    "medium": "novel",
+    "planning_mode": "hybrid",
+    "ending_status": "directional",
+    "north_star": {
+      "premise": "A ferryman records crossings after the river changes course.",
+      "intended_experience": "Patient uncertainty with accumulating consequence.",
+      "central_question": "What is owed to a place that no longer exists?",
+      "ending_vector": "The final crossing is refused.",
+      "formal_principle": "Records alternate with embodied scenes.",
+      "must_not_become": "A puzzle whose answer erases the human cost."
+    },
+    "external_source_ids": [
+      "source-note-001"
+    ]
+  },
+  "facts": [
+    {
+      "id": "fact-001",
+      "state": "canonical",
+      "statement": "The eastern landing is unusable after the river shifts.",
+      "source_id": "source-note-001",
+      "effective_from": "event-001",
+      "confidence": 1.0,
+      "supersedes": []
+    },
+    {
+      "id": "fact-002",
+      "state": "provisional",
+      "statement": "A buried channel may reach the abandoned landing.",
+      "source_id": "decision-001",
+      "effective_from": null,
+      "confidence": 0.4,
+      "supersedes": []
+    },
+    {
+      "id": "fact-003",
+      "state": "intentionally-unknown",
+      "statement": "The reason the warning bell rang before dawn is withheld.",
+      "source_id": "scene-001",
+      "effective_from": "event-001",
+      "confidence": 0.0,
+      "supersedes": []
+    },
+    {
+      "id": "fact-004",
+      "state": "canonical",
+      "statement": "A second boat crossed during the same watch.",
+      "source_id": "event-002",
+      "effective_from": "event-002",
+      "confidence": 1.0,
+      "supersedes": []
+    },
+    {
+      "id": "fact-005",
+      "state": "rejected",
+      "statement": "The old landing moved intact to the western bank.",
+      "source_id": "fact-001",
+      "effective_from": null,
+      "confidence": 0.1,
+      "supersedes": []
+    },
+    {
+      "id": "fact-006",
+      "state": "contradicted",
+      "statement": "Only one boat crossed during the first watch.",
+      "source_id": "fact-004",
+      "effective_from": "event-003",
+      "confidence": 0.2,
+      "supersedes": []
+    }
+  ],
+  "characters": [
+    {
+      "id": "character-001",
+      "display_name": "Mara Vale",
+      "current_state": {
+        "duty": "recording",
+        "trust": "wary"
+      },
+      "knowledge": [
+        {
+          "fact_id": "fact-001",
+          "status": "known",
+          "learned_event_id": "event-001"
+        },
+        {
+          "fact_id": "fact-003",
+          "status": "suspected",
+          "learned_event_id": "event-002"
+        },
+        {
+          "fact_id": "fact-006",
+          "status": "believed",
+          "learned_event_id": "event-003"
+        }
+      ]
+    },
+    {
+      "id": "character-002",
+      "display_name": "Ilan Rook",
+      "current_state": {
+        "location": "west-bank",
+        "role": "surveyor"
+      },
+      "knowledge": [
+        {
+          "fact_id": "fact-004",
+          "status": "concealed",
+          "learned_event_id": "event-002"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "event-001",
+      "sequence": 1,
+      "time_label": "First watch",
+      "starts_at": "2042-04-03",
+      "ends_at": "2042-04-03",
+      "location": "eastern-landing",
+      "participant_ids": [
+        "character-001"
+      ],
+      "cause_ids": [],
+      "consequence_ids": [
+        "event-003"
+      ],
+      "fact_ids": [
+        "fact-001"
+      ],
+      "state_changes": [
+        {
+          "entity_id": "character-001",
+          "field": "trust",
+          "from": null,
+          "to": "guarded"
+        }
+      ]
+    },
+    {
+      "id": "event-002",
+      "sequence": 2,
+      "time_label": "First watch, simultaneous crossing",
+      "starts_at": "2042-04-03",
+      "ends_at": "2042-04-03",
+      "location": "western-channel",
+      "participant_ids": [
+        "character-002"
+      ],
+      "cause_ids": [],
+      "consequence_ids": [
+        "event-003"
+      ],
+      "fact_ids": [
+        "fact-004"
+      ],
+      "state_changes": [
+        {
+          "entity_id": "character-001",
+          "field": "duty",
+          "from": null,
+          "to": "recording"
+        }
+      ]
+    },
+    {
+      "id": "event-003",
+      "sequence": 3,
+      "time_label": "Following morning",
+      "starts_at": "2042-04-04",
+      "ends_at": "2042-04-04",
+      "location": "record-house",
+      "participant_ids": [
+        "character-001",
+        "character-002"
+      ],
+      "cause_ids": [
+        "event-001",
+        "event-002"
+      ],
+      "consequence_ids": [
+        "event-004"
+      ],
+      "fact_ids": [
+        "fact-001",
+        "fact-004"
+      ],
+      "state_changes": [
+        {
+          "entity_id": "character-001",
+          "field": "trust",
+          "from": "guarded",
+          "to": "open"
+        }
+      ]
+    },
+    {
+      "id": "event-004",
+      "sequence": 4,
+      "time_label": "Third morning",
+      "starts_at": "2042-04-06",
+      "ends_at": "2042-04-06",
+      "location": "western-channel",
+      "participant_ids": [
+        "character-001"
+      ],
+      "cause_ids": [
+        "event-003"
+      ],
+      "consequence_ids": [],
+      "fact_ids": [
+        "fact-001"
+      ],
+      "state_changes": [
+        {
+          "entity_id": "character-001",
+          "field": "trust",
+          "from": "open",
+          "to": "wary"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-001",
+      "status": "drafted",
+      "event_ids": [
+        "event-001",
+        "event-002"
+      ],
+      "thread_ids": [
+        "thread-001",
+        "thread-003"
+      ],
+      "promise_ids": [
+        "promise-001",
+        "promise-003"
+      ],
+      "motif_ids": [
+        "motif-001"
+      ],
+      "viewpoint_character_id": "character-001",
+      "intended_change": "Mara begins a record she expects to control."
+    },
+    {
+      "id": "scene-002",
+      "status": "revised",
+      "event_ids": [
+        "event-003"
+      ],
+      "thread_ids": [
+        "thread-001",
+        "thread-002"
+      ],
+      "promise_ids": [
+        "promise-001",
+        "promise-002"
+      ],
+      "motif_ids": [
+        "motif-001"
+      ],
+      "viewpoint_character_id": "character-002",
+      "intended_change": "Ilan reveals the record has omitted a crossing."
+    },
+    {
+      "id": "scene-003",
+      "status": "planned",
+      "event_ids": [
+        "event-004"
+      ],
+      "thread_ids": [
+        "thread-002",
+        "thread-003"
+      ],
+      "promise_ids": [
+        "promise-001",
+        "promise-003"
+      ],
+      "motif_ids": [
+        "motif-001"
+      ],
+      "viewpoint_character_id": "character-001",
+      "intended_change": "Mara refuses to certify a convenient account."
+    }
+  ],
+  "threads": [
+    {
+      "id": "thread-001",
+      "status": "dormant",
+      "opened_scene_id": "scene-001",
+      "last_advanced_scene_id": "scene-002",
+      "target_window": "chapter-010",
+      "dependency_ids": []
+    },
+    {
+      "id": "thread-002",
+      "status": "open",
+      "opened_scene_id": "scene-002",
+      "last_advanced_scene_id": "scene-003",
+      "target_window": "chapter-008",
+      "dependency_ids": [
+        "thread-001"
+      ]
+    },
+    {
+      "id": "thread-003",
+      "status": "closed",
+      "opened_scene_id": "scene-001",
+      "last_advanced_scene_id": "scene-003",
+      "target_window": "chapter-004",
+      "dependency_ids": []
+    }
+  ],
+  "promises": [
+    {
+      "id": "promise-001",
+      "status": "transformed",
+      "created_scene_id": "scene-001",
+      "expected_scale": "story-arc",
+      "due_window": "chapter-012",
+      "payoff_candidate_ids": [
+        "scene-003"
+      ]
+    },
+    {
+      "id": "promise-002",
+      "status": "open",
+      "created_scene_id": "scene-002",
+      "expected_scale": "sequence",
+      "due_window": "chapter-006",
+      "payoff_candidate_ids": []
+    },
+    {
+      "id": "promise-003",
+      "status": "paid",
+      "created_scene_id": "scene-001",
+      "expected_scale": "scene",
+      "due_window": "chapter-004",
+      "payoff_candidate_ids": [
+        "scene-003"
+      ]
+    }
+  ],
+  "motifs": [
+    {
+      "id": "motif-001",
+      "recurrences": [
+        {
+          "scene_id": "scene-001",
+          "meaning": "A tally promises control."
+        },
+        {
+          "scene_id": "scene-002",
+          "meaning": "The same tally exposes an omission."
+        },
+        {
+          "scene_id": "scene-003",
+          "meaning": "An unfinished tally becomes an ethical refusal."
+        }
+      ]
+    }
+  ],
+  "world_rules": [
+    {
+      "id": "world-rule-001",
+      "state": "canonical",
+      "rule": "Crossing records acquire legal force at sunrise.",
+      "exceptions": [
+        "Flood closures suspend certification."
+      ],
+      "evidence_fact_ids": [
+        "fact-001"
+      ],
+      "cost": "A false entry can dispossess a household."
+    },
+    {
+      "id": "world-rule-002",
+      "state": "provisional",
+      "rule": "A buried channel can reopen without warning.",
+      "exceptions": [],
+      "evidence_fact_ids": [
+        "fact-002"
+      ],
+      "cost": "Survey routes become unreliable."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision-001",
+      "date": "2042-04-01",
+      "owner": "author",
+      "status": "accepted",
+      "choice": "Keep the buried channel provisional.",
+      "reason": "The uncertainty supports the central question.",
+      "supersedes": []
+    },
+    {
+      "id": "decision-002",
+      "date": "2042-04-02",
+      "owner": "author",
+      "status": "rejected",
+      "choice": "Move the old landing intact across the river.",
+      "reason": "It removes the material loss.",
+      "supersedes": []
+    },
+    {
+      "id": "decision-003",
+      "date": "2042-04-02",
+      "owner": "author",
+      "status": "superseded",
+      "choice": "Resolve the bell mystery in chapter four.",
+      "reason": "An early answer once seemed useful.",
+      "supersedes": []
+    },
+    {
+      "id": "decision-004",
+      "date": "2042-04-05",
+      "owner": "author",
+      "status": "accepted",
+      "choice": "Keep the bell mystery intentionally unknown through chapter four.",
+      "reason": "The withheld cause preserves consequential uncertainty.",
+      "supersedes": [
+        "decision-003"
+      ]
+    }
+  ],
+  "provisional_ideas": [
+    {
+      "id": "provisional-idea-001",
+      "description": "The buried channel may become a late route.",
+      "source_id": "decision-001",
+      "status": "exploring"
+    }
+  ],
+  "cut_archive": [
+    {
+      "id": "cut-item-001",
+      "description": "A ceremonial crossing that resolved the dispute too neatly.",
+      "source_id": "scene-003",
+      "status": "archived"
+    }
+  ],
+  "resume": {
+    "current_unit": "chapter-004",
+    "active_threads": [
+      "thread-001",
+      "thread-002"
+    ],
+    "next_decisions": [
+      "decision-004"
+    ],
+    "recent_changes": [
+      "event-003",
+      "event-004"
+    ],
+    "known_risks": [
+      "The dormant landing thread may age past its target window."
+    ]
+  }
+}

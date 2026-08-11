@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Studio"
+  short_description: "Develop, critique, and revise narrative work"
+  default_prompt: "Use $writing-studio to develop this story while preserving my intent and voice."

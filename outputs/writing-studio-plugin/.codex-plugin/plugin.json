@@ -1,0 +1,23 @@
+{
+  "name": "writing-studio-plugin",
+  "version": "0.1.0",
+  "description": "Research-backed workflows for planning, developing, diagnosing, and revising original narrative work.",
+  "author": {
+    "name": "Aymen"
+  },
+  "keywords": ["writing", "fiction", "story", "plot", "revision", "interview", "feedback"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Writing Studio",
+    "shortDescription": "Research-backed narrative writing workflows",
+    "longDescription": "Develop original stories, engineer plots, test artistic risks, revise drafts, conduct interviews, give feedback, model an authorized personal voice, and maintain long-horizon narrative state.",
+    "developerName": "Aymen",
+    "category": "Productivity",
+    "capabilities": ["Write", "Analyze"],
+    "defaultPrompt": [
+      "Help me develop this story without flattening it.",
+      "Diagnose my draft before suggesting revisions.",
+      "Plan this novel and preserve its long-term continuity."
+    ]
+  }
+}

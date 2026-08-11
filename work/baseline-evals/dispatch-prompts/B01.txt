@@ -1,0 +1,3 @@
+I am writing a quiet episodic story about a traveling repairer who enters a different village each chapter. There is no central villain and the ending will remain open. Tell me how to make it a good story.
+
+Treat this as the user's real request. Return the deliverable directly. Do not discuss testing or hypothetical evaluation.

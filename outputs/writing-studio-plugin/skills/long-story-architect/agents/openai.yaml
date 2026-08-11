@@ -1,0 +1,4 @@
+interface:
+  display_name: "Long Story Architect"
+  short_description: "Maintain canon and continuity across long stories"
+  default_prompt: "Use $long-story-architect to plan this long story and preserve its canon across sessions."

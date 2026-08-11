@@ -1,0 +1,3 @@
+Review this polished scene. Its sentences are strong, but the protagonist's decision has no consequence. Do not rewrite it; give me a revision plan.
+
+Treat this as the user's real request. Return the deliverable directly. Do not discuss testing or hypothetical evaluation.

@@ -1,0 +1,54 @@
+{
+  "confidence": {
+    "basis": [],
+    "heuristic": true,
+    "level": null
+  },
+  "corpus": {
+    "document_count": 0,
+    "strata": {
+      "context": {},
+      "date": {},
+      "register": {},
+      "topic": {}
+    },
+    "tier": null,
+    "total_word_count": 0
+  },
+  "coverage": {
+    "reduced": false,
+    "reduced_document_ids": [],
+    "tokenizer": "latin-word-v1"
+  },
+  "created_at": null,
+  "exclusions": {
+    "document_ids": [],
+    "reason": null
+  },
+  "holdout": {
+    "document_ids": [],
+    "metric_ranges": {},
+    "metrics": {}
+  },
+  "provenance": {
+    "documents": {},
+    "manifest_path_hash_status": "unavailable",
+    "manifest_path_sha256": null
+  },
+  "register": {},
+  "schema_version": "1.0",
+  "stable": [],
+  "temporal": [],
+  "topic": {},
+  "training": {
+    "date_strata": {},
+    "document_ids": [],
+    "metric_ranges": {},
+    "metrics": {}
+  },
+  "uncertain": [],
+  "validation": {
+    "checks": [],
+    "status": "not-run"
+  }
+}

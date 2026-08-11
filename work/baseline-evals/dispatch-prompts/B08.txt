@@ -1,0 +1,3 @@
+Give candid feedback on this early draft. The writer wants reader response and at most three priorities, not a rewrite.
+
+Treat this as the user's real request. Return the deliverable directly. Do not discuss testing or hypothetical evaluation.

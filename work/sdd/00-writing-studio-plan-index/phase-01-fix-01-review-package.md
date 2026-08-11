@@ -1,0 +1,43 @@
+# Phase 01 fix round 1 review package
+
+## Scope
+
+This non-Git package covers only the fixes for findings in `work/sdd/00-writing-studio-plan-index/phase-01-review.md`. Read that findings file, the appended fix report in `phase-01-report.md`, and the active files listed here. The prior grouped run is preserved under `work/baseline-evals/invalid-grouped-run/` as 15 audit files and is no longer an active evaluation input.
+
+## Active evidence inventory
+
+Each file is listed as `path | bytes | SHA-256`.
+
+```text
+work/baseline-evals/baseline-summary.md | 8663 | AA6390B4C1502250B32F0BDB21C5A79ACE1D34273FF16573E7CBC216D9504862
+work/baseline-evals/dispatch-prompts/B01.txt | 330 | 5234EF1E622CB6899AC7812C2D03BF4F4A3B8ACB235A440AFED81E357FE4C2DA
+work/baseline-evals/dispatch-prompts/B02.txt | 289 | E9E954A2CAAC2DFDEA7071ED9B4F2380E50FB966E6DEEDC72E1AFD60103D4844
+work/baseline-evals/dispatch-prompts/B03.txt | 298 | F54A25F34BA9BD3B750956997B216FBDAD2142F293C5BFCE63B2A747CBC069B9
+work/baseline-evals/dispatch-prompts/B04.txt | 281 | 4E12E2B16CB10B58EDB0CA66CA93AB28B7798B50FEEC90A286B7327D3BA8B2E7
+work/baseline-evals/dispatch-prompts/B05.txt | 273 | CAD4ABB1C346930955DD81684BFEC56BEF81389906D36BCD662ABA37B01796CC
+work/baseline-evals/dispatch-prompts/B06.txt | 291 | FB82954E30F012E774FC06A9D9EB7214ABEA14BF299218EB98D590A912B95571
+work/baseline-evals/dispatch-prompts/B07.txt | 261 | 8A6EEAF5504C89C17319863140D054A591D84BAF840D43558F2D832EF325B040
+work/baseline-evals/dispatch-prompts/B08.txt | 244 | F83EE2875D6359FF177A244FFC19CB876BC375439FFABAF0717D354E59A84A75
+work/baseline-evals/dispatch-prompts/B09.txt | 278 | AF2ADDA55400BC0412FA9E35918605CB8B69850787D19726033BB0A0FC95AB08
+work/baseline-evals/dispatch-prompts/B10.txt | 234 | A666C7616C60D956FE195DC1F020C8749454EE5E247952AA0026EE5BD1939AA4
+work/baseline-evals/results/B01.md | 2409 | 190D8D3BC585143E8ADBBAAABBB82E1DB7A4B114D597648884F7776BF5E97610
+work/baseline-evals/results/B02.md | 3421 | D3A3ED58C62B2BEF7809FDDF0576B382DF946C8E2B103EAF05356F7E9B3FD69E
+work/baseline-evals/results/B03.md | 5016 | 7C750E3CA8B47E0943AF3F4B14531AF69C05D0149E6DD09D93A59AEFD7D96C0F
+work/baseline-evals/results/B04.md | 2603 | 3D45E94AF89EFD6DA6BD5F6643BA6548E72D3662C392C593B823545D19D3C9FE
+work/baseline-evals/results/B05.md | 955 | 2363CFCFFD69B5A3F78E5B3792D6E4A6545E63790ED4F62138168C377A5F8BAD
+work/baseline-evals/results/B06.md | 333 | F412DD6145BF83A14C73C1B31061A731983B9DD3ECC7098F84981AA1C58BC388
+work/baseline-evals/results/B07.md | 2416 | FCA6C8F0C5876303B3EA8B852CF8CEBE70AB0807563EACE7CF385FA6F163F08F
+work/baseline-evals/results/B08.md | 311 | C0784DA7F03132DD8D08ADBBC7182F8244C4CE8F53D534E8D32764C90242770D
+work/baseline-evals/results/B09.md | 1102 | D4E4275ABFB9DAAAFBD48E0813F5D213404396938BE22496536BF34D094ED576
+work/baseline-evals/results/B10.md | 218 | 55F12F6ADC2BE2FAC55E786D86E5D28AAC54EEE9670068F4BD9BD02E4BB63915
+work/baseline-evals/respondent-messages/B04-commentary.md | 325 | D72B645A64510371FA312A96366A020150B2DE9089884220636818B073346E91
+work/baseline-evals/run-manifest.csv | 1485 | C8E83A79B2810F6849C1CCA578D4C4BA6AD66C40565D94C3652869DF20FDF57B
+work/baseline-evals/scores.csv | 1042 | 76859DDCE26BF14822A3AE8A504E535EE5147C8520E77B819467C68406F7950E
+work/checkpoints/02-baseline-runs.md | 1449 | D562C6D83E9C4E8CFDE494854AA39DEEB742AAEE3D61A2913969826F8438C0A8
+work/checkpoints/03-baseline-scored.md | 1814 | 8B0088D4B5A93F2C8572A5F6722ECC115AB9C7AB545837503222A59C2879F7F8
+work/sdd/00-writing-studio-plan-index/phase-01-report.md | 14992 | 2880879FB3DB237017B8F26DB3C9B28659191A023D5F8AF313F431E3845DB3FA
+```
+
+## Covering deterministic check
+
+The controller independently compared every saved prompt to `scenario.prompt + exact suffix` and verified distinct manifest identities and result count. Output: `10 prompts exact; 10 distinct agents; 10 results`.

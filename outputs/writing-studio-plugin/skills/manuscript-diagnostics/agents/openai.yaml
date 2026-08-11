@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manuscript Diagnostics"
+  short_description: "Find manuscript problems before prescribing fixes"
+  default_prompt: "Use $manuscript-diagnostics to diagnose what is not working in this draft without rewriting it."

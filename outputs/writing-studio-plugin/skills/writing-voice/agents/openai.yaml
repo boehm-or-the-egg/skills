@@ -1,0 +1,6 @@
+interface:
+  display_name: "Writing Voice"
+  short_description: "Model and preserve an authorized personal voice"
+  default_prompt: "Use $writing-voice to analyze my authorized samples and build a validated voice profile."
+policy:
+  allow_implicit_invocation: false

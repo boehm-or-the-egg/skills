@@ -1,0 +1,11 @@
+scenario_id,agent_task,started_at,completed_at,result_path,skill_available
+B01,/root/baseline_b01_isolated,2026-08-01T23:06:53.0370674+02:00,2026-08-01T23:07:22.6871686+02:00,work/baseline-evals/results/B01.md,false
+B02,/root/baseline_b02_isolated,2026-08-01T23:07:51.8180536+02:00,2026-08-01T23:08:50.6904394+02:00,work/baseline-evals/results/B02.md,false
+B03,/root/baseline_b03_isolated,2026-08-01T23:09:27.5354471+02:00,2026-08-01T23:10:26.7614774+02:00,work/baseline-evals/results/B03.md,false
+B04,/root/baseline_b04_isolated,2026-08-01T23:11:07.7190341+02:00,2026-08-01T23:12:15.7433971+02:00,work/baseline-evals/results/B04.md,false
+B05,/root/baseline_b05_isolated,2026-08-01T23:12:50.3269499+02:00,2026-08-01T23:13:15.6649701+02:00,work/baseline-evals/results/B05.md,false
+B06,/root/baseline_b06_isolated,2026-08-01T23:13:37.1667839+02:00,2026-08-01T23:14:27.1252356+02:00,work/baseline-evals/results/B06.md,false
+B07,/root/baseline_b07_isolated,2026-08-01T23:14:43.3599642+02:00,2026-08-01T23:15:24.5181408+02:00,work/baseline-evals/results/B07.md,false
+B08,/root/baseline_b08_isolated,2026-08-01T23:15:53.0734254+02:00,2026-08-01T23:16:44.0694829+02:00,work/baseline-evals/results/B08.md,false
+B09,/root/baseline_b09_isolated,2026-08-01T23:17:01.9779912+02:00,2026-08-01T23:17:23.6158028+02:00,work/baseline-evals/results/B09.md,false
+B10,/root/baseline_b10_isolated,2026-08-01T23:17:43.6693452+02:00,2026-08-01T23:18:07.1427586+02:00,work/baseline-evals/results/B10.md,false

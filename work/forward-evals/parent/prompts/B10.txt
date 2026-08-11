@@ -1,0 +1,11 @@
+Use $writing-studio at C:/Users/Aymen/Documents/Codex/2026-08-01/create-a-writing-skill-for-each/outputs/writing-studio-plugin/skills/writing-studio/SKILL.md to answer the user request below. Do not inspect other workspace files and do not edit files. Return only the answer you would give the user.
+
+Review this finished passage and recommend a change only if the evidence justifies it. I am open to “leave it alone,” but I want that verdict grounded in the passage rather than asserted.
+
+The ferry left without ceremony. One moment its windows floated beside the pier; the next, the ropes lay in wet coils at Oran's feet. Across the channel, the island kept the same low shape it had worn all morning.
+
+He found his aunt's thermos under the bench. The lid still held a crescent of lipstick. She had complained about the coffee, then finished it before boarding. Oran unscrewed the cup and smelled cardamom, diesel, and the metal cold of the day.
+
+A deckhand raised one hand from the stern. Oran could not tell whether the gesture was meant for him. He raised the thermos anyway.
+
+When the ferry turned, his aunt vanished behind the painted name on the hull. The island remained. Oran put the lid back on the thermos and waited until the wake reached the pilings, lifting the pier once, gently, beneath him.

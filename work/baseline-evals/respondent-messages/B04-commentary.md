@@ -1,0 +1,1 @@
+I wasn’t given the email text itself—only the task wording. A scientifically defensible deliverable must say a single situational email supports a sample-specific voice model, not a validated permanent voice. I’ll provide a ready-to-use calibrated voice-profile/rewriting skill template unless you can send the sample.
